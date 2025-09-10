@@ -1,0 +1,5 @@
+{
+  "success_get_clientes": "Clientes obtenidos exitosamente",
+  "no_clientes": "No se encontraron clientes",
+  "error_server": "Error interno del servidor"
+}
